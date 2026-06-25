@@ -139,7 +139,7 @@ Day 7:  "Now I'm ready to build ANYTHING" 🚀
 
 ---
 
-## 🎯 **2025 Mission: Possible** 
+## 🎯 **2026 Mission: Possible** 
 
 ```javascript
 const goals2025 = [
